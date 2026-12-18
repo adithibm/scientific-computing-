@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Scientific Computing Platforms – MATLAB &amp; Simulink</title>
+<meta name="claude:search" content="Interactive report on scientific computing platforms in engineering education, research and industry, with a deep dive on MATLAB and Simulink. Includes live RC circuit, frequency response and platform cost simulators, a semester roadmap, references and AI prompts. Dark space-themed, similar to a course microsite.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#070b14;--card:#101828;--ink:#e6edf7;--mut:#93a1b8;--acc:#38bdf8;--acc2:#fb923c;--line:#223049;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f4f7fb;--card:#fff;--ink:#0f1a2b;--mut:#51607a;--acc:#0369a1;--acc2:#c2410c;--line:#d5deea}}
+:root[data-theme="dark"]{--bg:#070b14;--card:#101828;--ink:#e6edf7;--mut:#93a1b8;--acc:#38bdf8;--acc2:#fb923c;--line:#223049}
+html{scroll-padding-top:56px}*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+nav{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:14px;overflow-x:auto;padding:10px 16px;z-index:5;font-size:13px;white-space:nowrap}
+nav a{color:var(--mut);text-decoration:none}nav a:hover{color:var(--acc)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+main{max-width:860px;margin:auto;padding:0 16px 60px}
+.cover{min-height:80vh;display:flex;flex-direction:column;justify-content:center;background:radial-gradient(ellipse at 70% 20%,rgba(56,189,248,.25),transparent 60%),radial-gradient(ellipse at 20% 90%,rgba(251,146,60,.15),transparent 55%)}
+.tag{color:var(--acc);letter-spacing:.2em;font-size:12px;text-transform:uppercase}
+h1{font-size:clamp(30px,7vw,52px);line-height:1.1;margin:.3em 0}h2{font-size:26px;margin:2em 0 .4em;color:var(--acc)}h3{margin:.2em 0}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.c{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+.c p,.c li{color:var(--mut);font-size:14px;margin:.3em 0}ul{padding-left:18px}
+.sc{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px;min-width:560px}th,td{border-bottom:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}th{color:var(--acc)}
+canvas{width:100%;display:block;background:var(--card);border:1px solid var(--line);border-radius:12px}
+label{display:block;font-size:13px;color:var(--mut);margin:8px 0 0}input[type=range]{width:100%}b.v{color:var(--acc2)}
+.fig{font-size:12px;color:var(--mut);margin:6px 0 16px}
+button{background:var(--acc);color:var(--bg);border:0;border-radius:8px;padding:8px 14px;font-weight:600;margin-right:6px}
+code,pre{background:var(--card);border:1px solid var(--line);border-radius:8px;font-size:13px}pre{padding:12px;overflow-x:auto;white-space:pre-wrap}code{padding:1px 5px}
+.tl{border-left:2px solid var(--acc);padding-left:14px}.tl div{margin:0 0 14px}
+svg text{fill:var(--ink);font:12px system-ui}
+</style></head><body>
+<nav><a href="#top">Cover</a><a href="#why">Why it matters</a><a href="#list">Platforms</a><a href="#matlab">MATLAB &amp; Simulink</a><a href="#lab">Live labs</a><a href="#sky">Cost skyline</a><a href="#edu">Education &amp; industry</a><a href="#plan">My roadmap</a><a href="#ai">GenAI prompts</a><a href="#refs">References</a></nav>
+<main>
+<section class="cover" id="top">
+<div class="tag">NIT Jalandhar · B.Tech ECE · Semester 1</div>
+<h1>Scientific Computing Platforms: turning equations into digital reality</h1>
+<p style="color:var(--mut)">Report by <b>Adithi B M</b> · Focus platform: <b>MATLAB &amp; Simulink</b> · Scroll for live simulations (all graphs on this page are computed in your browser).</p>
+<div class="c"><b>Index</b><ol style="color:var(--mut);font-size:14px"><li>Why scientific computing matters</li><li>Popular platforms</li><li>MATLAB &amp; Simulink deep dive</li><li>Live labs: RC circuit and filter response</li><li>Platform cost skyline (3D)</li><li>Relevance in education and industry</li><li>My adoption roadmap</li><li>GenAI prompts used</li><li>References</li></ol></div>
+</section>
+
+<h2 id="why">1. Why scientific computing matters</h2>
+<p>Scientific computing means using numerical methods, simulation and data analysis to solve problems that are too complex, costly or dangerous to solve by hand or by experiment alone. A platform bundles the language, maths libraries, plotting, simulation and toolboxes into one environment.</p>
+<div class="g">
+<div class="c"><h3>Education</h3><p>Students see theory (Laplace, Fourier, filters) as live graphs, and check homework answers numerically.</p></div>
+<div class="c"><h3>Research</h3><p>Reproducible experiments, parameter sweeps, statistics and visualisation before any hardware is built.</p></div>
+<div class="c"><h3>Innovation</h3><p>Fast prototyping: test ten designs in an afternoon, keep the best, then build it.</p></div>
+<div class="c"><h3>Industrial R&amp;D</h3><p>Model-based design cuts prototype cost; code generation moves models straight to embedded hardware.</p></div>
+</div>
+
+<h2 id="list">2. Popular platforms in academia and industry</h2>
+<div class="sc"><table><tr><th>Platform</th><th>Type</th><th>Best known for</th></tr>
+<tr><td>MATLAB &amp; Simulink</td><td>Commercial</td><td>Matrix maths, signal processing, control, model-based design</td></tr>
+<tr><td>Python (NumPy, SciPy, Matplotlib)</td><td>Open source</td><td>General science, AI/ML, automation, free and huge ecosystem</td></tr>
+<tr><td>GNU Octave</td><td>Open source</td><td>Free, mostly MATLAB-compatible syntax</td></tr>
+<tr><td>Julia</td><td>Open source</td><td>High-speed numerical computing, differential equations</td></tr>
+<tr><td>Wolfram Mathematica</td><td>Commercial</td><td>Symbolic maths and derivations</td></tr>
+<tr><td>COMSOL / Ansys</td><td>Commercial</td><td>Multiphysics: heat, structures, fluids, electromagnetics</td></tr>
+<tr><td>LTspice / ngspice</td><td>Free</td><td>Analog and power circuit simulation</td></tr>
+<tr><td>LabVIEW</td><td>Commercial</td><td>Instrument control and data acquisition</td></tr>
+<tr><td>R, Scilab</td><td>Open source</td><td>Statistics (R); MATLAB-like numerics (Scilab)</td></tr></table></div>
+<p><b>My choice: MATLAB &amp; Simulink</b>, because it matches ECE core subjects (circuits, signals, control, DSP, communications) and is widely used in industry.</p>
+
+<h2 id="matlab">3. MATLAB &amp; Simulink deep dive</h2>
+<p><b>MATLAB</b> ("Matrix Laboratory") treats every variable as a matrix, so a loop over 1,000 values often becomes one line. <b>Simulink</b> lets you build a system by dragging and connecting blocks instead of writing equations.</p>
+<svg viewBox="0 0 720 96" width="100%" role="img" aria-label="Workflow diagram"><g fill="none" stroke="var(--acc)" stroke-width="1.5">
+<rect x="4" y="20" width="150" height="56" rx="8"/><rect x="184" y="20" width="160" height="56" rx="8"/><rect x="374" y="20" width="160" height="56" rx="8"/><rect x="564" y="20" width="150" height="56" rx="8"/>
+<path d="M154 48h30M344 48h30M534 48h30"/></g>
+<text x="79" y="44" text-anchor="middle">1. Model</text><text x="79" y="62" text-anchor="middle">equations / blocks</text>
+<text x="264" y="44" text-anchor="middle">2. Simulate</text><text x="264" y="62" text-anchor="middle">solve over time</text>
+<text x="454" y="44" text-anchor="middle">3. Analyse</text><text x="454" y="62" text-anchor="middle">plots, Bode, stats</text>
+<text x="639" y="44" text-anchor="middle">4. Deploy</text><text x="639" y="62" text-anchor="middle">C/HDL code, hardware</text></svg>
+<p class="fig">Figure 1: Typical MATLAB/Simulink workflow.</p>
+<div class="g">
+<div class="c"><h3>Core features</h3><ul><li>Matrix and linear algebra engine</li><li>2D/3D plotting, Live Scripts</li><li>Apps (Signal Analyzer, Filter Designer)</li><li>Symbolic maths, ODE solvers</li></ul></div>
+<div class="c"><h3>Key toolboxes</h3><ul><li>Signal Processing, DSP System</li><li>Control System</li><li>Communications, Antenna</li><li>Simscape Electrical, HDL Coder</li><li>Deep Learning, Optimization</li></ul></div>
+<div class="c"><h3>Capabilities</h3><ul><li>Fourier/Laplace analysis, filtering</li><li>Time-domain and frequency-domain simulation</li><li>Optimisation and curve fitting</li><li>Automatic C and HDL code generation</li></ul></div>
+<div class="c"><h3>Application areas</h3><ul><li>Power electronics, motor drives</li><li>Wireless and radar systems</li><li>Automotive, aerospace control</li><li>Medical signals (ECG), image processing</li><li>VLSI: HDL Coder to FPGA/ASIC flow</li></ul></div></div>
+<pre>% RC low-pass filter step response in MATLAB
+R = 1e3; C = 1e-6;
+sys = tf(1, [R*C 1]);
+step(sys); bode(sys); grid on</pre>
+
+<h2 id="lab">4. Live labs (interactive)</h2>
+<p>These recreate what a MATLAB script or Simulink model would plot. Move the sliders; both graphs update.</p>
+<div class="c">
+<label>Resistance R: <b class="v" id="rv"></b> kΩ<input id="R" type="range" min="1" max="100" value="10"></label>
+<label>Capacitance C: <b class="v" id="cv"></b> µF<input id="C" type="range" min="1" max="100" value="10"></label>
+<label>Source voltage V: <b class="v" id="vv"></b> V<input id="V" type="range" min="1" max="12" value="5"></label>
+<p id="out"></p></div>
+<canvas id="c1" width="800" height="320"></canvas>
+<p class="fig">Figure 2: RC charging (solid) and discharging (dashed) voltage across the capacitor. Time axis spans 5τ.</p>
+<canvas id="c2" width="800" height="320"></canvas>
+<p class="fig">Figure 3: Bode magnitude of the same RC low-pass filter (the passive-filter topic in Circuit Theory). Vertical line marks f<sub>c</sub> = 1/(2πRC), where gain is −3 dB.</p>
+
+<h2 id="sky">5. Platform Skyline: a 3D cost model</h2>
+<p>Total cost = seats × (licence per year × years + setup hours × hourly rate). <b>The numbers below are assumed for illustration only</b>; check current pricing and your campus licence.</p>
+<div class="c"><label>Team size: <b class="v" id="tv"></b><input id="T" type="range" min="1" max="50" value="5"></label>
+<label>Years: <b class="v" id="yv"></b><input id="Y" type="range" min="1" max="5" value="3"></label>
+<label>Engineer rate: $<b class="v" id="hv"></b>/hr<input id="H" type="range" min="10" max="100" value="40"></label></div>
+<canvas id="c3" width="800" height="360"></canvas>
+<p class="fig">Figure 4: Blue = licence cost, orange = setup/learning time. Assumed: Python 0 licence/120 h setup; Octave 0/80; MATLAB 900/30; Mathematica 1,000/50; COMSOL 4,000/40.</p>
+
+<h2 id="edu">6. Relevance in engineering education and industry</h2>
+<div class="g">
+<div class="c"><h3>In education</h3><ul><li>Turns abstract theory into visible waveforms</li><li>Common language across ECE courses</li><li>Builds skills employers expect on day one</li></ul></div>
+<div class="c"><h3>In industry</h3><ul><li>Model-based design in automotive, aerospace, telecom</li><li>Simulate before building hardware, saving cost</li><li>Generated code goes to microcontrollers and FPGAs</li></ul></div></div>
+<p><b>Honest trade-off:</b> MATLAB is paid software, while Python is free and dominates AI/ML. A strong engineer knows both, so I plan to use MATLAB for circuits, signals and control, and Python for data, ML and automation.</p>
+
+<h2 id="plan">7. How I will use it in coming semesters</h2>
+<div class="tl">
+<div><b>Semester 1–2</b><br><span style="color:var(--mut)">Learn syntax, plotting, vectors. Verify circuit-theory answers (RC/RLC, filters). Submit lab plots from scripts.</span></div>
+<div><b>Semester 3–4</b><br><span style="color:var(--mut)">Signals &amp; Systems: Fourier/Laplace, convolution, sampling. Analog circuits and network analysis in Simulink/Simscape.</span></div>
+<div><b>Semester 5–6</b><br><span style="color:var(--mut)">Control design (PID tuning), DSP filter design, communications simulations (modulation, noise, BER).</span></div>
+<div><b>Semester 7–8</b><br><span style="color:var(--mut)">Capstone: HDL generation toward FPGA flow, ML on sensor data, research papers with reproducible figures.</span></div></div>
+<p>Projects I would try: ECG filtering, a motor speed controller, and an FM radio simulation.</p>
+
+<h2 id="ai">8. GenAI tools and prompts used</h2>
+<p><b>Tool:</b> Claude (Anthropic), used for drafting structure and interactive code. <b>Prompt (exact):</b></p>
+<pre>Explain the relevance and significance of Scientific Computing Platforms in engineering education, research, innovation, and industrial R&amp;D. First, list some of the most popular scientific computing platforms used in academia and industry. Select any one platform of your choice from your list and explore its key features, tools, utilities, computational capabilities, and application areas. Discuss its relevance in engineering education and industry. Finally, as a first-semester engineering student, explain how you foresee using and adopting this platform in your coursework, laboratory assignments, projects, and research activities during the forthcoming semesters. Include relevant screenshots, graphs, waveforms, diagrams, and pictures wherever necessary to make the report clear, informative, and easy to understand. Include a complete list of all references... If GenAI tools are used... include the exact prompts. Smth like the reference vids</pre>
+<p style="color:var(--mut);font-size:14px">Add any other prompts you personally used before submitting. Verify all facts against the references below.</p>
+
+<h2 id="refs">9. References</h2>
+<ol style="font-size:14px;color:var(--mut)">
+<li>MathWorks. MATLAB product page. https://www.mathworks.com/products/matlab.html</li>
+<li>MathWorks. Simulink product page. https://www.mathworks.com/products/simulink.html</li>
+<li>MathWorks. MATLAB documentation. https://www.mathworks.com/help/matlab/</li>
+<li>MathWorks. Control System Toolbox and Signal Processing Toolbox documentation. https://www.mathworks.com/help/</li>
+<li>MathWorks. MATLAB Onramp (free tutorial). https://matlabacademy.mathworks.com/</li>
+<li>Harris, C. R. et al. (2020). Array programming with NumPy. <i>Nature</i> 585, 357–362.</li>
+<li>Virtanen, P. et al. (2020). SciPy 1.0: fundamental algorithms for scientific computing in Python. <i>Nature Methods</i> 17, 261–272.</li>
+<li>Bezanson, J. et al. (2017). Julia: a fresh approach to numerical computing. <i>SIAM Review</i> 59(1), 65–98.</li>
+<li>GNU Octave. https://octave.org</li>
+<li>Python / SciPy / NumPy. https://www.python.org · https://scipy.org · https://numpy.org</li>
+<li>Wolfram Research. Mathematica. https://www.wolfram.com/mathematica/</li>
+<li>COMSOL Multiphysics. https://www.comsol.com</li>
+<li>Analog Devices. LTspice. https://www.analog.com/en/resources/design-tools-and-calculators/ltspice-simulator.html</li>
+<li>Sedra, A. &amp; Smith, K. <i>Microelectronic Circuits</i> and course notes, Circuit Theory (ECDC0101), NIT Jalandhar.</li>
+<li>Claude (Anthropic), https://claude.ai: used for drafting and code, see section 8.</li></ol>
+<p class="fig">Screenshots: figures 2–4 are generated live on this page. Add your own MATLAB/Simulink screenshots from your lab machine before submitting.</p>
+</main>
+<script>
+const $=id=>document.getElementById(id),cs=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+function setup(c){const d=devicePixelRatio||1,w=c.clientWidth,h=c.clientHeight||c.height*w/c.width;c.width=w*d;c.height=h*d;const x=c.getContext('2d');x.scale(d,d);return[x,w,h]}
+function axes(x,w,h,l){x.strokeStyle=cs('--line');x.fillStyle=cs('--mut');x.font='11px system-ui';x.lineWidth=1;for(let i=0;i<=4;i++){const y=30+(h-60)*i/4;x.beginPath();x.moveTo(40,y);x.lineTo(w-10,y);x.stroke();x.fillText(l[i],4,y+4)}}
+function draw(){
+const R=+$('R').value,C=+$('C').value,V=+$('V').value;$('rv').textContent=R;$('cv').textContent=C;$('vv').textContent=V;
+const tau=R*C/1000,fc=1e6/(2*Math.PI*R*1e3*C);// tau ms (kΩ*µF); fc Hz
+$('out').innerHTML='τ = RC = <b class="v">'+tau.toFixed(1)+' ms</b> · cutoff f<sub>c</sub> = <b class="v">'+(fc>=1000?(fc/1000).toFixed(2)+' kHz':fc.toFixed(1)+' Hz')+'</b> · capacitor reaches 63.2% of V after one τ ('+(0.632*V).toFixed(2)+' V)';
+let [x,w,h]=setup($('c1'));axes(x,w,h,[V,V*.75,V*.5,V*.25,0].map(v=>v.toFixed(1)));
+const pl=(f,col,dash)=>{x.beginPath();x.setLineDash(dash);x.strokeStyle=col;x.lineWidth=2;for(let i=0;i<=200;i++){const t=5*i/200,px=40+(w-50)*i/200,py=h-30-(h-60)*f(t)/V;i?x.lineTo(px,py):x.moveTo(px,py)}x.stroke();x.setLineDash([])};
+pl(t=>V*(1-Math.exp(-t)),cs('--acc'),[]);pl(t=>V*Math.exp(-t),cs('--acc2'),[6,4]);
+x.fillStyle=cs('--mut');for(let k=0;k<=5;k++)x.fillText(k+'τ',40+(w-50)*k/5-6,h-10);
+[x,w,h]=setup($('c2'));axes(x,w,h,['0 dB','-20','-40','-60','-80']);
+const L=f=>-10*Math.log10(1+(f/fc)**2),lx=f=>40+(w-50)*(Math.log10(f)-0)/6;
+x.beginPath();x.strokeStyle=cs('--acc');x.lineWidth=2;for(let i=0;i<=240;i++){const f=10**(6*i/240),py=30+(h-60)*Math.min(1,-L(f)/80);i?x.lineTo(lx(f),py):x.moveTo(lx(f),py)}x.stroke();
+if(fc>=1&&fc<=1e6){x.strokeStyle=cs('--acc2');x.setLineDash([5,4]);x.beginPath();x.moveTo(lx(fc),30);x.lineTo(lx(fc),h-30);x.stroke();x.setLineDash([])}
+x.fillStyle=cs('--mut');['1 Hz','10','100','1k','10k','100k','1 MHz'].forEach((s,i)=>x.fillText(s,40+(w-50)*i/6-8,h-10));
+sky()}
+const P=[['Python',0,120,'#38bdf8'],['Octave',0,80,'#38bdf8'],['MATLAB',900,30,'#38bdf8'],['Mathematica',1000,50,'#38bdf8'],['COMSOL',4000,40,'#38bdf8']];
+function sky(){const T=+$('T').value,Y=+$('Y').value,H=+$('H').value;$('tv').textContent=T;$('yv').textContent=Y;$('hv').textContent=H;
+const [x,w,h]=setup($('c3'));const lic=P.map(p=>T*p[1]*Y),set=P.map(p=>T*p[2]*H),tot=P.map((p,i)=>lic[i]+set[i]),mx=Math.max(...tot,1);
+const bw=Math.min(70,w/8),gap=w/6,dx=bw*.45,dy=bw*.25,base=h-50;
+P.forEach((p,i)=>{const bx=gap*.6+i*gap,sh=(base-70)*set[i]/mx,lh=(base-70)*lic[i]/mx;
+const box=(y0,hh,c1,c2,c3)=>{if(hh<.5)return;x.fillStyle=c1;x.fillRect(bx,y0-hh,bw,hh);x.fillStyle=c2;x.beginPath();x.moveTo(bx+bw,y0);x.lineTo(bx+bw+dx,y0-dy);x.lineTo(bx+bw+dx,y0-hh-dy);x.lineTo(bx+bw,y0-hh);x.fill();x.fillStyle=c3;x.beginPath();x.moveTo(bx,y0-hh);x.lineTo(bx+dx,y0-hh-dy);x.lineTo(bx+bw+dx,y0-hh-dy);x.lineTo(bx+bw,y0-hh);x.fill()};
+box(base,lh,'#2563eb','#1e40af','#60a5fa');box(base-lh,sh,'#f97316','#c2410c','#fdba74');
+x.fillStyle=cs('--ink');x.font='12px system-ui';x.textAlign='center';x.fillText(p[0],bx+bw/2+dx/2,base+18);x.fillStyle=cs('--acc2');x.fillText('$'+tot[i].toLocaleString(),bx+bw/2+dx/2,base-lh-sh-dy-8);x.textAlign='left'})}
+['R','C','V','T','Y','H'].forEach(i=>$(i).addEventListener('input',draw));addEventListener('resize',draw);draw();
+</script></body></html>
